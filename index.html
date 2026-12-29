@@ -2,109 +2,198 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Troy Guerena | IT services for homes and small businesses</title>
     <meta name="description" content="Troy Guerena provides on-site and remote IT support for homes and small businesses, billed by invoice after the work is done. Based in Alpharetta, Georgia.">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#09061A">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preload" href="fonts/young-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" as="image" type="image/avif" media="(max-width: 860px)" href="images/hero-phone-864.avif" imagesrcset="images/hero-phone-480.avif 480w, images/hero-phone-720.avif 720w, images/hero-phone-864.avif 864w" imagesizes="100vw">
+    <link rel="preload" as="image" type="image/avif" media="(min-width: 861px)" href="images/hero-wide-1280.avif" imagesrcset="images/hero-wide-800.avif 800w, images/hero-wide-1280.avif 1280w" imagesizes="(min-width: 1280px) 1280px, 100vw">
     <link rel="stylesheet" href="styles.css">
+    <noscript>
+      <style>
+        .reveal { opacity: 1; transform: none; }
+      </style>
+    </noscript>
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <header class="site-header">
-      <div class="wrap header-inner">
-        <a class="brand" href="#top">
-          <span class="mark" aria-hidden="true">TG</span>
-          <span class="brand-name">Troy Guerena</span>
-        </a>
-        <nav class="site-nav" aria-label="Page">
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="#top">Troy Guerena</a>
+        <nav aria-label="On this page">
           <a href="#services">Services</a>
           <a href="#how-it-works">How it works</a>
-          <a href="#contact">Contact</a>
           <a href="#policies">Policies</a>
+          <a href="#contact">Contact</a>
         </nav>
       </div>
     </header>
 
     <main id="main">
       <section class="hero" id="top" aria-labelledby="page-title">
-        <div class="wrap hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow">Alpharetta, Georgia</p>
-            <h1 id="page-title">Troy Guerena</h1>
-            <p class="tagline">IT services for homes and small businesses.</p>
-            <p class="intro">On-site and remote IT support, billed by invoice after the work is done. Based in Alpharetta, Georgia.</p>
-            <p class="hero-action">
-              <a class="button" href="mailto:tguerena@gmail.com">Email tguerena@gmail.com</a>
-            </p>
-          </div>
-          <aside class="hero-card" aria-labelledby="hero-contact-heading">
-            <h2 id="hero-contact-heading">Contact</h2>
-            <p><a href="mailto:tguerena@gmail.com">tguerena@gmail.com</a></p>
-            <p class="hero-card-note">On-site and remote IT support, billed by invoice after the work is done.</p>
-          </aside>
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="hero-media">
+          <picture>
+            <source media="(max-width: 860px)" type="image/avif" srcset="images/hero-phone-480.avif 480w, images/hero-phone-720.avif 720w, images/hero-phone-864.avif 864w" sizes="100vw">
+            <source media="(max-width: 860px)" type="image/webp" srcset="images/hero-phone-480.webp 480w, images/hero-phone-720.webp 720w, images/hero-phone-864.webp 864w" sizes="100vw">
+            <source media="(max-width: 860px)" srcset="images/hero-phone-480.jpg 480w, images/hero-phone-720.jpg 720w, images/hero-phone-864.jpg 864w" sizes="100vw">
+            <source media="(min-width: 861px)" type="image/avif" srcset="images/hero-wide-800.avif 800w, images/hero-wide-1280.avif 1280w" sizes="(min-width: 1280px) 1280px, 100vw">
+            <source media="(min-width: 861px)" type="image/webp" srcset="images/hero-wide-800.webp 800w, images/hero-wide-1280.webp 1280w" sizes="(min-width: 1280px) 1280px, 100vw">
+            <img src="images/hero-wide-1280.jpg" srcset="images/hero-wide-800.jpg 800w, images/hero-wide-1280.jpg 1280w" sizes="(min-width: 1280px) 1280px, 100vw" width="1280" height="720" alt="A house and a small shop at night, joined by streams of teal light under a violet glow." fetchpriority="high" decoding="async">
+          </picture>
+        </div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="wrap hero-copy">
+          <p class="eyebrow">Alpharetta, Georgia</p>
+          <h1 id="page-title">Troy Guerena</h1>
+          <p class="hero-tag">IT services for <em>homes and small businesses.</em></p>
+          <p class="lede">On&#8209;site and remote IT support, billed by invoice after the work is done. <span>Based in Alpharetta,&nbsp;Georgia.</span></p>
+          <p class="actions">
+            <a class="button" href="mailto:tguerena@gmail.com">Email tguerena@gmail.com</a>
+            <a class="button button-ghost" href="#policies">Refunds and cancellations</a>
+          </p>
         </div>
       </section>
 
       <section class="section" id="services" aria-labelledby="services-heading">
         <div class="wrap">
-          <h2 id="services-heading">Services</h2>
-          <ul class="service-list">
-            <li>On-site service calls</li>
-            <li>Remote support</li>
-            <li>Computer, network and Wi-Fi troubleshooting</li>
-            <li>Security incident investigation</li>
-          </ul>
+          <p class="eyebrow reveal">Services</p>
+          <h2 id="services-heading" class="reveal">Help for the computer, the network and the Wi&#8209;Fi.</h2>
+
+          <article class="panel reveal">
+            <figure class="panel-art">
+              <picture>
+                <source type="image/avif" srcset="images/service-onsite-640.avif 640w, images/service-onsite-960.avif 960w, images/service-onsite-1152.avif 1152w" sizes="(max-width: 860px) 100vw, (max-width: 1280px) 58vw, 680px">
+                <source type="image/webp" srcset="images/service-onsite-640.webp 640w, images/service-onsite-960.webp 960w, images/service-onsite-1152.webp 1152w" sizes="(max-width: 860px) 100vw, (max-width: 1280px) 58vw, 680px">
+                <img src="images/service-onsite-960.jpg" srcset="images/service-onsite-640.jpg 640w, images/service-onsite-960.jpg 960w, images/service-onsite-1152.jpg 1152w" sizes="(max-width: 860px) 100vw, (max-width: 1280px) 58vw, 680px" width="1152" height="864" alt="An open equipment case with a laptop on a front porch at night." loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <div class="panel-copy">
+              <p class="num">01</p>
+              <h3>On-site service calls</h3>
+              <p>Hands&#8209;on help at your home or business.</p>
+            </div>
+          </article>
+
+          <article class="panel panel-flip reveal">
+            <figure class="panel-art">
+              <picture>
+                <source type="image/avif" srcset="images/service-remote-640.avif 640w, images/service-remote-960.avif 960w, images/service-remote-1152.avif 1152w" sizes="(max-width: 860px) 100vw, (max-width: 1280px) 58vw, 680px">
+                <source type="image/webp" srcset="images/service-remote-640.webp 640w, images/service-remote-960.webp 960w, images/service-remote-1152.webp 1152w" sizes="(max-width: 860px) 100vw, (max-width: 1280px) 58vw, 680px">
+                <img src="images/service-remote-960.jpg" srcset="images/service-remote-640.jpg 640w, images/service-remote-960.jpg 960w, images/service-remote-1152.jpg 1152w" sizes="(max-width: 860px) 100vw, (max-width: 1280px) 58vw, 680px" width="1152" height="864" alt="Two laptops facing each other, connected by a ribbon of teal and violet light." loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <div class="panel-copy">
+              <p class="num">02</p>
+              <h3>Remote support</h3>
+              <p>Help from a distance, when a visit is not needed.</p>
+            </div>
+          </article>
+
+          <article class="panel reveal">
+            <figure class="panel-art">
+              <picture>
+                <source type="image/avif" srcset="images/service-network-640.avif 640w, images/service-network-960.avif 960w, images/service-network-1152.avif 1152w" sizes="(max-width: 860px) 100vw, (max-width: 1280px) 58vw, 680px">
+                <source type="image/webp" srcset="images/service-network-640.webp 640w, images/service-network-960.webp 960w, images/service-network-1152.webp 1152w" sizes="(max-width: 860px) 100vw, (max-width: 1280px) 58vw, 680px">
+                <img src="images/service-network-960.jpg" srcset="images/service-network-640.jpg 640w, images/service-network-960.jpg 960w, images/service-network-1152.jpg 1152w" sizes="(max-width: 860px) 100vw, (max-width: 1280px) 58vw, 680px" width="1152" height="864" alt="A wireless router surrounded by rings of teal and violet light." loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <div class="panel-copy">
+              <p class="num">03</p>
+              <h3>Computer, network and Wi&#8209;Fi troubleshooting</h3>
+              <p>Find the problem with a computer, a network, or Wi&#8209;Fi.</p>
+            </div>
+          </article>
+
+          <article class="panel panel-flip reveal">
+            <figure class="panel-art">
+              <picture>
+                <source type="image/avif" srcset="images/service-security-640.avif 640w, images/service-security-960.avif 960w, images/service-security-1152.avif 1152w" sizes="(max-width: 860px) 100vw, (max-width: 1280px) 58vw, 680px">
+                <source type="image/webp" srcset="images/service-security-640.webp 640w, images/service-security-960.webp 960w, images/service-security-1152.webp 1152w" sizes="(max-width: 860px) 100vw, (max-width: 1280px) 58vw, 680px">
+                <img src="images/service-security-960.jpg" srcset="images/service-security-640.jpg 640w, images/service-security-960.jpg 960w, images/service-security-1152.jpg 1152w" sizes="(max-width: 860px) 100vw, (max-width: 1280px) 58vw, 680px" width="1152" height="864" alt="A magnifying glass examining a laptop, with a glowing form inside the lens." loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <div class="panel-copy">
+              <p class="num">04</p>
+              <h3>Security incident investigation</h3>
+              <p>Look into a security incident and sort out what happened.</p>
+            </div>
+          </article>
         </div>
       </section>
 
-      <section class="section section-alt" id="how-it-works" aria-labelledby="how-heading">
+      <section class="section section-night" id="how-it-works" aria-labelledby="how-heading">
         <div class="wrap">
-          <h2 id="how-heading">How it works</h2>
+          <p class="eyebrow reveal">How it works</p>
+          <h2 id="how-heading" class="reveal">Three steps, then an invoice.</h2>
           <ol class="steps">
-            <li>
-              <span class="step-num" aria-hidden="true">1</span>
-              <p>Email what's going on.</p>
+            <li class="card reveal">
+              <span class="num" aria-hidden="true">01</span>
+              <h3>Email what's going on.</h3>
+              <p>Write to tguerena@gmail.com and say what you need help with.</p>
             </li>
-            <li>
-              <span class="step-num" aria-hidden="true">2</span>
-              <p>Work is done on-site or remotely.</p>
+            <li class="card reveal">
+              <span class="num" aria-hidden="true">02</span>
+              <h3>Work is done on&#8209;site or remotely.</h3>
+              <p>The visit is at your home or business, or the help is from a distance.</p>
             </li>
-            <li>
-              <span class="step-num" aria-hidden="true">3</span>
-              <p>You get an itemized invoice and can pay it online.</p>
+            <li class="card reveal">
+              <span class="num" aria-hidden="true">03</span>
+              <h3>You get an itemized invoice and can pay it online.</h3>
+              <p>The invoice comes after the work is done.</p>
             </li>
           </ol>
         </div>
       </section>
 
-      <section class="section" id="contact" aria-labelledby="contact-heading">
-        <div class="wrap contact-block">
-          <h2 id="contact-heading">Contact</h2>
-          <p class="contact-lead">Email <a href="mailto:tguerena@gmail.com">tguerena@gmail.com</a>.</p>
-        </div>
-      </section>
-
-      <section class="section section-alt" id="policies" aria-labelledby="policies-heading">
-        <div class="wrap policies">
-          <h2 id="policies-heading">Policies</h2>
-
-          <h3 id="refunds-heading">Refunds and disputes</h3>
-          <p>If something on your invoice looks wrong or the work didn't solve the problem as agreed, email within 14 days of the invoice date. I'll review it and correct the work, adjust the invoice, or refund the affected charge to your original payment method.</p>
-
-          <h3 id="cancellations-heading">Cancellations</h3>
-          <p>Email to cancel or reschedule a visit before work starts, at no charge.</p>
+      <section class="section section-paper" id="policies" aria-labelledby="policies-heading">
+        <div class="wrap">
+          <p class="eyebrow eyebrow-ink reveal">Policies</p>
+          <h2 id="policies-heading" class="reveal">Refunds, disputes and cancellations.</h2>
+          <div class="policy-grid">
+            <article class="card card-paper reveal">
+              <h3 id="refunds-heading">Refunds and disputes</h3>
+              <p>If something on your invoice looks wrong or the work didn't solve the problem as agreed, email within 14 days of the invoice date. I'll review it and correct the work, adjust the invoice, or refund the affected charge to your original payment method.</p>
+            </article>
+            <article class="card card-paper reveal">
+              <h3 id="cancellations-heading">Cancellations</h3>
+              <p>Email to cancel or reschedule a visit before work starts, at no charge.</p>
+            </article>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="wrap">
-        <p>© 2026 Troy Guerena.</p>
+    <footer class="foot" id="contact" aria-labelledby="contact-heading">
+      <div class="foot-stage">
+        <div class="foot-glow" aria-hidden="true"></div>
+        <div class="foot-media">
+          <picture>
+            <source type="image/avif" srcset="images/devices-wide-720.avif 720w, images/devices-wide-1280.avif 1280w" sizes="(min-width: 1280px) 1280px, 100vw">
+            <source type="image/webp" srcset="images/devices-wide-720.webp 720w, images/devices-wide-1280.webp 1280w" sizes="(min-width: 1280px) 1280px, 100vw">
+            <img src="images/devices-wide-1280.jpg" srcset="images/devices-wide-720.jpg 720w, images/devices-wide-1280.jpg 1280w" sizes="(min-width: 1280px) 1280px, 100vw" width="1280" height="720" alt="A laptop, phone, router, and small computer linked by ribbons of teal and violet light." loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="foot-shade" aria-hidden="true"></div>
+        <div class="wrap foot-inner">
+          <div class="foot-copyblock">
+            <h2 id="contact-heading">Email what's going on.</h2>
+            <p class="foot-copy">On&#8209;site and remote IT support, billed by invoice after the work is done.</p>
+            <a class="mail" href="mailto:tguerena@gmail.com">tguerena@gmail.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="wrap foot-base">
+        <span class="mark" aria-hidden="true">TG</span>
+        <p class="legal">© 2026 Troy Guerena.</p>
       </div>
     </footer>
+
+    <script src="main.js" defer></script>
   </body>
 </html>
